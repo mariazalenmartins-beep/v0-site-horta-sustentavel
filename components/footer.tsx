@@ -33,7 +33,7 @@ export function Footer() {
 
           {/* Informações */}
           <div className="space-y-4">
-            <h3 className="font-semibold">Projeto Agrinho 2025</h3>
+            <h3 className="font-semibold">Projeto Agrinho 2026</h3>
             <div className="text-sm text-primary-foreground/70 space-y-2">
               <p><strong className="text-primary-foreground">Escola:</strong> Colégio Godomá</p>
               <p><strong className="text-primary-foreground">Responsável:</strong> Maria Eduarda Zalen Martins</p>
@@ -44,10 +44,10 @@ export function Footer() {
 
         <div className="border-t border-primary-foreground/20 pt-8 text-center">
           <p className="text-sm text-primary-foreground/60 flex items-center justify-center gap-1">
-            Feito com <Heart className="w-4 h-4 text-destructive fill-destructive" /> para o Projeto Agrinho 2025
+            Feito com <Heart className="w-4 h-4 text-destructive fill-destructive" /> para o Projeto Agrinho 2026
           </p>
           <p className="text-xs text-primary-foreground/40 mt-2">
-            © 2025 Colégio Godomá - Todos os direitos reservados
+            © 2026 Colégio Godomá - Todos os direitos reservados
           </p>
         </div>
       </div>

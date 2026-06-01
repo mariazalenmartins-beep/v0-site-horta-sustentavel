@@ -28,7 +28,7 @@ export function HeroSection() {
       <div className="relative z-10 container mx-auto px-6 text-center">
         <div className="inline-flex items-center gap-2 bg-primary-foreground/10 rounded-full px-4 py-2 mb-6">
           <Sprout className="w-5 h-5 text-secondary" />
-          <span className="text-primary-foreground/90 text-sm font-medium">Projeto Agrinho 2025</span>
+          <span className="text-primary-foreground/90 text-sm font-medium">Projeto Agrinho 2026</span>
         </div>
 
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-6 text-balance leading-tight">
